@@ -1,0 +1,32 @@
+
+# Compiled Java files
+*.class
+*.jar
+
+# Build output
+build/
+bin/
+target/
+
+# Eclipse IDE
+.metadata/
+.settings/
+.recommenders/
+*.launch
+
+# Database credentials
+db.properties
+config/db.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/
