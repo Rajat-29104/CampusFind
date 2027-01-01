@@ -280,15 +280,3 @@ Engineering Student | Java Developer | Web Development Enthusiast
 \<a href="[https://github.com/Rajat-29104/CampusFind](https://github.com/Rajat-29104/CampusFind)"> \<img src="[https://img.shields.io/badge/Explore-CampusFind-203A43?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-CampusFind-203A43?style=for-the-badge\&logo=github)" alt="CampusFind Repository"/> \</a>
 
 \</div>
-
----
-
-\<div align="center">
-
-### ⭐ If you find this project useful, consider giving it a star!
-
-**CampusFind — Making campus lost and found management easier.**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" alt="Animated footer"/>
-
-\</div>
