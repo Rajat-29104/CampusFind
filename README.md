@@ -1,29 +1,18 @@
 # 🔎 CampusFind — Campus Lost & Found Portal
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=CampusFind&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Lost%20%26%20Found%20Management%20System&descAlignY=58&descSize=20" width="100%" alt="CampusFind animated banner"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=CampusFind&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Lost%20%26%20Found%20Management%20System&descAlignY=58&descSize=20](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=CampusFind\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Lost%20%26%20Found%20Management%20System\&descAlignY=58\&descSize=20)" width="100%" alt="CampusFind animated banner"/>
 
 ### Find What's Lost. Return What's Found.
 
 *A centralized web application designed to simplify lost and found item management within a college campus.*
 
-<p>
-  <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk" alt="Java"/>
-  <img src="https://img.shields.io/badge/JSP-Dynamic%20Web-blue?style=for-the-badge" alt="JSP"/>
-  <img src="https://img.shields.io/badge/Servlets-Controller-green?style=for-the-badge" alt="Servlets"/>
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/JDBC-Connectivity-orange?style=for-the-badge" alt="JDBC"/>
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge\&logo=openjdk)" alt="Java"/>   \<img src="[https://img.shields.io/badge/JSP-Dynamic%20Web-blue?style=for-the-badge](https://img.shields.io/badge/JSP-Dynamic%20Web-blue?style=for-the-badge)" alt="JSP"/>   \<img src="[https://img.shields.io/badge/Servlets-Controller-green?style=for-the-badge](https://img.shields.io/badge/Servlets-Controller-green?style=for-the-badge)" alt="Servlets"/>   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/JDBC-Connectivity-orange?style=for-the-badge](https://img.shields.io/badge/JDBC-Connectivity-orange?style=for-the-badge)" alt="JDBC"/> \</p>
 
-<p>
-  <a href="https://github.com/Rajat-29104/CampusFind">Repository</a> •
-  <a href="#features">Features</a> •
-  <a href="#architecture">Architecture</a> •
-  <a href="#installation--setup">Installation</a>
-</p>
+\<p>   \<a href="[https://github.com/Rajat-29104/CampusFind](https://github.com/Rajat-29104/CampusFind)">Repository\</a> •   \<a href="#features">Features\</a> •   \<a href="#architecture">Architecture\</a> •   \<a href="#installation--setup">Installation\</a> \</p>
 
-</div>
+\</div>
 
 ---
 
@@ -60,19 +49,19 @@ The project uses Java Servlets for request handling, JSP for dynamic web pages, 
 
 ## 🛠️ Technology Stack
 
-| Technology | Application |
-|---|---|
-| Java | Backend programming |
-| Java Servlets | Request and response handling |
-| JSP | Dynamic web pages |
-| JDBC | Database connectivity |
-| MySQL | Relational database |
-| HTML5 | Web page structure |
-| CSS3 | Styling and layout |
-| JavaScript | Client-side functionality, where implemented |
-| Apache Tomcat | Web server |
-| Eclipse IDE | Development environment |
-| Git & GitHub | Version control |
+| Technology    | Application                                  |
+| ------------- | -------------------------------------------- |
+| Java          | Backend programming                          |
+| Java Servlets | Request and response handling                |
+| JSP           | Dynamic web pages                            |
+| JDBC          | Database connectivity                        |
+| MySQL         | Relational database                          |
+| HTML5         | Web page structure                           |
+| CSS3          | Styling and layout                           |
+| JavaScript    | Client-side functionality, where implemented |
+| Apache Tomcat | Web server                                   |
+| Eclipse IDE   | Development environment                      |
+| Git & GitHub  | Version control                              |
 
 ---
 
@@ -101,14 +90,14 @@ flowchart TD
 
 ### Architecture Components
 
-| Component | Responsibility |
-|---|---|
-| Controller | Handles application requests through Servlets. |
-| DAO | Manages database access and SQL operations. |
-| Model | Represents application entities such as User and Item. |
-| Util | Provides database connection functionality. |
-| Webapp | Contains the web interface and application resources. |
-| MySQL | Stores application data. |
+| Component  | Responsibility                                         |
+| ---------- | ------------------------------------------------------ |
+| Controller | Handles application requests through Servlets.         |
+| DAO        | Manages database access and SQL operations.            |
+| Model      | Represents application entities such as User and Item. |
+| Util       | Provides database connection functionality.            |
+| Webapp     | Contains the web interface and application resources.  |
+| MySQL      | Stores application data.                               |
 
 ---
 
@@ -255,15 +244,15 @@ git clone https://github.com/Rajat-29104/CampusFind.git
 
 Visual previews of the actual application will be added here after capturing the running website.
 
-<div align="center">
+\<div align="center">
 
-| Home Page | Lost & Found |
-|:---:|:---:|
-| `screenshots/home.png` | `screenshots/items.png` |
-| Login / Registration | Item Details |
+|        Home Page        |          Lost & Found          |
+| :---------------------: | :----------------------------: |
+|  `screenshots/home.png` |     `screenshots/items.png`    |
+|   Login / Registration  |          Item Details          |
 | `screenshots/login.png` | `screenshots/item-details.png` |
 
-</div>
+\</div>
 
 > Add actual screenshots inside a `screenshots/` folder and replace these placeholders with their GitHub image paths.
 
@@ -275,4 +264,65 @@ Visual previews of the actual application will be added here after capturing the
 flowchart TD
     A([Start]) --> B[Open CampusFind]
     B --> C[Access Web Interface]
-    C
+    C --> D{User Action}
+    D --> E[Report Lost or Found Item]
+    D --> F[Browse Item Information]
+    E --> G[Servlet Processing]
+    F --> G
+    G --> H[DAO Database Operations]
+    H --> I[(MySQL Database)]
+    I --> J[Return Application Response]
+    J --> K([Display Result])
+```
+
+---
+
+## 🔐 Security & Configuration
+
+- Keep database credentials private.
+- Do not commit local configuration files containing passwords.
+- Avoid uploading real personal information.
+- Keep generated build files and compiled `.class` files out of version control.
+- Use `.gitignore` to exclude unnecessary and sensitive files.
+
+---
+
+## 🚧 Future Enhancements
+
+Potential improvements for future versions include:
+
+- Advanced item search and filtering.
+- Image-based item reporting.
+- Email notifications for item-related updates.
+- Improved user dashboard.
+- Enhanced authentication and authorization.
+- Responsive interface for mobile devices.
+- Better item status tracking.
+
+---
+
+## 👨‍💻 Author
+
+\<div align="center">
+
+### Rajat Tailor
+
+Java Developer | Engineering Student | Web Development Enthusiast
+
+\<a href="[https://github.com/Rajat-29104](https://github.com/Rajat-29104)">   \<img src="[https://img.shields.io/badge/GitHub-Rajat--29104-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Rajat--29104-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/> \</a>
+
+\<a href="[https://github.com/Rajat-29104/CampusFind](https://github.com/Rajat-29104/CampusFind)">   \<img src="[https://img.shields.io/badge/Project-CampusFind-2C5364?style=for-the-badge&logo=github](https://img.shields.io/badge/Project-CampusFind-2C5364?style=for-the-badge\&logo=github)" alt="CampusFind Repository"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ⭐ If you find this project useful, consider giving it a star!
+
+**CampusFind — Making campus lost and found management easier.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=110\&section=footer)" width="100%" alt="Footer banner"/>
+
+\</div>
